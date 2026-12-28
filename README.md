@@ -1,30 +1,24 @@
-# Charishma Gowdu — Portfolio
+# My Portfolio
 
-A minimal, responsive personal portfolio built with React, Vite, and Tailwind CSS v4.
+Personal portfolio showcasing my projects, experience, technical skills, and writing.
 
-## Run locally
+## Tech Stack
 
-```bash
-npm install
-npm run dev
-```
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
 
-## Before publishing
+## Getting Started
 
-1. Update your email in `src/data/portfolio.js`.
-2. Replace the resume placeholder with your latest PDF at `public/Charishma-Gowdu-Resume.pdf`.
-3. Verify the TransUnion role/title and update the incoming role details when confirmed.
-4. Add the exact GitHub repository URLs for each project.
-5. Review project descriptions and technology lists to ensure they accurately describe your implementation.
-6. Update the year/periods if needed.
+Clone the repository:
 
-## Build for production
+    git clone https://github.com/Charishma-Gowdu/my-portfolio.git
 
-```bash
-npm run build
-npm run preview
-```
+Install dependencies:
 
-## Deploy
+    npm install
 
-Push the repository to GitHub, then import it into Vercel. Vercel will detect Vite and run the build command.
+Start the development server:
+
+    npm run dev
